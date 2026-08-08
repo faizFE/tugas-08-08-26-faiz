@@ -3,21 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/login-register.css">
     <title>Form Pendaftaran Pasien - RSUD</title>
 </head>
 <body>
     <header>
-        <h1>RSUD dr. Soetomo</h1>
-        <p>Rumah Sakit Umum Rujukan Tipe B</p>
-    </header>
+        <div class="header">
+            <span class="rsud">RSUD dr. Soetomo</span>
+            <span class="description">Rumah Sakit Umum Rujukan Tipe B</span>
+        </div>
+        </header>
     <main>
-        <form>
-
-        </form>
+        <div class="form">
+            <form>
+                <h3>Pendaftaran User</h3>
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Masukkan Email" required>
+                <label for="password">Kata Sandi</label>
+                <input type="password" id="password" placeholder="Masukkan Kata Sandi" required>
+                <button class="btn">Daftar</button>
+                <a href="login.html">Login</a>
+            </form>
+        </div>
     </main>
     <footer>
-
+        <p>© 2026 RSUD dr.Soetomo Tipe B. Hak Cipta Dilindungi Undang-undang.</p>
     </footer>
-    <script src="register.js"></script>
+    <script src="/js/register.js"></script>
 </body>
 </html>
